@@ -12,6 +12,6 @@
 //   （データの安全は RLS が守ります）。
 // ============================================================
 window.EB_CONFIG = {
-  SUPABASE_URL: 'https://bvvnqwozovhgpelcthrq.supabase.co/',
+  SUPABASE_URL: 'https://bvvnqwozovhgpelcthrq.supabase.co',
   SUPABASE_ANON_KEY: 'sb_publishable_2m2JQfic7On3W7niEARpIg_sved24RQ'
 };
